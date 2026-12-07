@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-label="Streak HUD — 172 logs, 96.6% show-up rate, longest chain 84 days, current chain 21 days">
+<title>Streak HUD — 172 logs, 96.6% show-up rate, longest chain 84 days, current chain 21 days</title>
+
+  
+  <defs>
+    <pattern id="ug" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1E2A4A" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="ug-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="210" rx="18" fill="#0B1020"/>
+  <rect width="960" height="210" rx="18" fill="url(#ug)"/>
+  <rect width="960" height="210" rx="18" fill="url(#ug-glow)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="208.5" rx="17.5" fill="none" stroke="#1E2A4A" stroke-width="1.5"/>
+  
+    <g>
+      <rect x="24" y="24" width="216" height="162" rx="14" fill="#111833" stroke="#1E2A4A"/>
+      <rect x="24" y="24" width="4" height="162" rx="2" fill="#2DD4BF"/>
+      <text x="44" y="52" fill="#2DD4BF" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing="2">LOGS WRITTEN</text>
+      <text x="44" y="100" fill="#F8FAFC" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="40" font-weight="800">172
+        <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.00s" fill="freeze"/>
+      </text>
+      <text x="44" y="126" fill="#CBD5E1" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13">across 178 days</text>
+      <text x="44" y="168" fill="#64748B" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">next: 180</text>
+      
+      <circle cx="196" cy="150" r="26" fill="none" stroke="#1E2A4A" stroke-width="6"/>
+      <circle cx="196" cy="150" r="26" fill="none" stroke="#2DD4BF" stroke-width="6" stroke-linecap="round"
+        stroke-dasharray="163.4" stroke-dashoffset="7.3" transform="rotate(-90 196 150)">
+        <animate attributeName="stroke-dashoffset" from="163.4" to="7.3" dur="1.6s" begin="0.20s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </circle>
+      <text x="196" y="154" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">96%</text>
+      
+    </g>
+    <g>
+      <rect x="256" y="24" width="216" height="162" rx="14" fill="#111833" stroke="#1E2A4A"/>
+      <rect x="256" y="24" width="4" height="162" rx="2" fill="#60A5FA"/>
+      <text x="276" y="52" fill="#60A5FA" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing="2">SHOW-UP RATE</text>
+      <text x="276" y="100" fill="#F8FAFC" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="40" font-weight="800">96.6%
+        <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.25s" fill="freeze"/>
+      </text>
+      <text x="276" y="126" fill="#CBD5E1" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13">6 days unlogged</text>
+      <text x="276" y="168" fill="#64748B" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">target: 100%</text>
+      
+      <circle cx="428" cy="150" r="26" fill="none" stroke="#1E2A4A" stroke-width="6"/>
+      <circle cx="428" cy="150" r="26" fill="none" stroke="#60A5FA" stroke-width="6" stroke-linecap="round"
+        stroke-dasharray="163.4" stroke-dashoffset="5.5" transform="rotate(-90 428 150)">
+        <animate attributeName="stroke-dashoffset" from="163.4" to="5.5" dur="1.6s" begin="0.45s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </circle>
+      <text x="428" y="154" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">97%</text>
+      
+    </g>
+    <g>
+      <rect x="488" y="24" width="216" height="162" rx="14" fill="#111833" stroke="#1E2A4A"/>
+      <rect x="488" y="24" width="4" height="162" rx="2" fill="#A78BFA"/>
+      <text x="508" y="52" fill="#A78BFA" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing="2">LONGEST CHAIN</text>
+      <text x="508" y="100" fill="#F8FAFC" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="40" font-weight="800">84d
+        <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.50s" fill="freeze"/>
+      </text>
+      <text x="508" y="126" fill="#CBD5E1" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13">Jun 12 → Sep 3</text>
+      <text x="508" y="168" fill="#64748B" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">goal: 365d</text>
+      
+      <circle cx="660" cy="150" r="26" fill="none" stroke="#1E2A4A" stroke-width="6"/>
+      <circle cx="660" cy="150" r="26" fill="none" stroke="#A78BFA" stroke-width="6" stroke-linecap="round"
+        stroke-dasharray="163.4" stroke-dashoffset="125.8" transform="rotate(-90 660 150)">
+        <animate attributeName="stroke-dashoffset" from="163.4" to="125.8" dur="1.6s" begin="0.70s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </circle>
+      <text x="660" y="154" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">23%</text>
+      
+    </g>
+    <g>
+      <rect x="720" y="24" width="216" height="162" rx="14" fill="#111833" stroke="#1E2A4A"/>
+      <rect x="720" y="24" width="4" height="162" rx="2" fill="#FB923C"/>
+      <text x="740" y="52" fill="#FB923C" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing="2">CURRENT CHAIN</text>
+      <text x="740" y="100" fill="#F8FAFC" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="40" font-weight="800">21d
+        <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.75s" fill="freeze"/>
+      </text>
+      <text x="740" y="126" fill="#CBD5E1" font-family="'Segoe UI','Inter',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13">since Nov 16</text>
+      <text x="740" y="168" fill="#64748B" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">next: 30d</text>
+      
+      <circle cx="892" cy="150" r="26" fill="none" stroke="#1E2A4A" stroke-width="6"/>
+      <circle cx="892" cy="150" r="26" fill="none" stroke="#FB923C" stroke-width="6" stroke-linecap="round"
+        stroke-dasharray="163.4" stroke-dashoffset="49.0" transform="rotate(-90 892 150)">
+        <animate attributeName="stroke-dashoffset" from="163.4" to="49.0" dur="1.6s" begin="0.95s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </circle>
+      <text x="892" y="154" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="11">70%</text>
+      <circle cx="914" cy="46" r="5" fill="#FB923C"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+      <text x="904" y="50" text-anchor="end" fill="#FB923C" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" font-weight="700">LIVE</text>
+    </g>
+</svg>
