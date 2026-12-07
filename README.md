@@ -1,296 +1,419 @@
 <!--
-  ARMAN LEARNING STREAK
-  A visual journal of consistency, engineering, and continuous learning.
+  ARMAN'S LEARNING STREAK — ARCADE EDITION
+  Every pixel in assets/arcade/ is drawn from daily-logs/ by: node scripts/quest-engine.js
 -->
 
 <div align="center">
 
-# 📓 Arman's Learning Streak
+<img src="assets/arcade/title.svg" alt="8-bit title screen: ARMAN'S LEARNING STREAK, with 1UP, HI-SCORE and CREDITS counters, a pixel coder at a laptop and a blinking PRESS START" width="100%"/>
 
-### Building skills. Shipping projects. Showing up every day.
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2600&pause=1100&color=FFD93D&background=140A2E&center=true&vCenter=true&width=760&height=46&lines=%3E+PLAYER+1+HAS+ENTERED+THE+GAME;%3E+NEW+DAY.+NEW+LOG.+SAME+PROMISE.;%3E+SAVE+PROGRESS%3F++%5BYES%5D++NO;%3E+6+CONTINUES+USED.+0+QUITS." alt="Dialogue box: PLAYER 1 HAS ENTERED THE GAME"/>
 
-*A public journal of the small steps that compound into meaningful progress.*
+[![Player 1](https://img.shields.io/badge/PLAYER_1-arman080325-140A2E?style=for-the-badge&logo=github&logoColor=140A2E&labelColor=FF4FD8&color=140A2E)](https://github.com/arman080325)
+[![Home base](https://img.shields.io/badge/HOME_BASE-portfolio-140A2E?style=for-the-badge&logo=googlechrome&logoColor=140A2E&labelColor=3DF5FF&color=140A2E)](https://www.arman-portfolio.online/)
+[![Last save](https://img.shields.io/github/last-commit/arman080325/arman-learning-streak?style=for-the-badge&label=LAST%20SAVE&labelColor=FFD93D&color=140A2E&logo=git&logoColor=140A2E)](https://github.com/arman080325/arman-learning-streak/commits/main)
 
-[![GitHub](https://img.shields.io/badge/GitHub-arman080325-181717?style=flat-square&logo=github)](https://github.com/arman080325)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A7B70?style=flat-square&logo=google-chrome&logoColor=white)](https://www.arman-portfolio.online/)
-[![Started](https://img.shields.io/badge/Started-12%20June%202026-2563EB?style=flat-square)](#-progress-dashboard)
-
-> **“Most people overestimate what they can do in a day and underestimate what they can do in a year of consistent days.”**
+| [🕹️ INSERT COIN](#️-insert-coin) | [🧙 PLAYER 1](#-player-1) | [🗺️ OVERWORLD](#️-overworld) | [💾 SAVE DATA](#-save-data) | [🏆 TROPHIES](#-trophy-room) | [🌳 SKILL TREE](#-skill-tree) |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| [👾 **BOSS RUSH**](#-boss-rush) | [🎒 **INVENTORY**](#-inventory) | [🗡️ **SIDE QUESTS**](#️-side-quests) | [🎮 **CONTROLS**](#-controls) | [📜 **QUEST LOG**](#-quest-log) | [💀 **CONTINUE?**](#-continue) |
 
 </div>
 
----
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
 
-## ✦ The idea behind this repository
+## 🕹️ INSERT COIN
 
-This repository is my public commitment to keep learning, building, experimenting, and documenting the process.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-It is not a highlight reel of perfect days. It is a record of the real ones: focused sessions, confusing concepts, debugging, revision, mistakes, experiments, and small wins.
+### 📖 The game
+
+A single-player, real-time, **no-reset** game that started on **12 June 2026** and has no end screen.
+
+Every day the player opens a fresh log, does the work, writes down what *actually* happened, and saves. Good days, wasted days, exam days, fever days, interview days — all saved, none edited.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Objective
+
+- 🪙 **One credit a day.** Each daily log is one credit.
+- 🔥 **Keep the combo.** Consecutive days build the chain.
+- ⚔️ **Make it count.** A credit is worth more XP when a track got real work.
+- 💀 **Never quit.** Continues are unlimited. Quitting isn't.
+
+</td>
+</tr>
+</table>
+
+> **“Most people overestimate what they can do in a day and underestimate what they can do in a year of consistent days.”** — *loading-screen tip #1*
+
+<details>
+<summary><b>🎮 Player background</b></summary>
+
+<br/>
+
+B.Tech CSE at **Silicon Institute of Technology, Bhubaneswar (2023–2027)**. Training in software development with the **Apna College Sigma Batch** and in cybersecurity with the **New Version Hacker (NVH) Ethical Hacking Course**. Stats below are a learning record, not a claim of mastery — the logs are the source of truth.
+
+</details>
+
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
+
+## 🧙 PLAYER 1
 
 <div align="center">
-
-### The one rule
-
-**One honest progress log every day. Keep the habit alive.**
-
+<img src="assets/arcade/player.svg" alt="Character sheet: Arman, level and XP, with stat bars for Web, DSA, Security, Lore, HP and Combo" width="100%"/>
 </div>
 
-Some days will bring substantial code or project progress. Other days may contain only revision, notes, or one lesson learned. The goal is honest consistency—not manufacturing activity to protect a number.
-
----
-
-## 🧭 My learning map
-
-I'm a B.Tech Computer Science and Engineering student at **Silicon Institute of Technology, Bhubaneswar (2023–2027)**, building experience across software development and cybersecurity.
-
-The map below shows how my learning areas connect.
+<!-- QUEST-STATS:START — generated by scripts/quest-engine.js, do not edit by hand -->
+| 💾 Save file | |
+|:--|:--|
+| 🧙 **Level** | **LV 8** · 3550 XP · 50 XP to LV 9 |
+| 🪙 **Credits** — logs written | **172** in 178 days (12 Jun 2026 → 6 Dec 2026) |
+| ❤️ **HP** — show-up rate | **96.6%** |
+| 👑 **Hi-score** — longest chain | **84 days** · 12 Jun 2026 → 3 Sep 2026 |
+| 🔥 **1UP** — current chain | **21 days** · since 16 Nov 2026 |
+| 💀 **Continues used** — unlogged days | **6** |
+| ⚔️ **Days with real work** | **88** of 172 · 24 multi-track combos |
+| 🏆 **Trophies** | 🏆🏆🏆🏆🏆🔒🏆🔒🏆🏆🏆🔒 9/12 |
 
 ```mermaid
-flowchart TB
-    A["🚀 Continuous Learning"] --> B["💻 Software Development"]
-    A --> C["🛡️ Cybersecurity"]
-    A --> D["🧠 Core Computer Science"]
-
-    B --> B1["Frontend & UI"]
-    B --> B2["Backend & APIs"]
-    B --> B3["Databases & Deployment"]
-
-    C --> C1["Linux & Networking"]
-    C --> C2["Web Security"]
-    C --> C3["Ethical Hacking & Labs"]
-
-    D --> D1["Java & C++"]
-    D --> D2["DSA & Problem Solving"]
-    D --> D3["Computer Science Fundamentals"]
-
-    B2 -. "Secure by design" .-> C2
-    C1 -. "Understand the systems" .-> B2
-
-    classDef root fill:#172554,color:#fff,stroke:#3B82F6,stroke-width:2px
-    classDef dev fill:#0F766E,color:#fff,stroke:#2DD4BF
-    classDef sec fill:#7C2D12,color:#fff,stroke:#FB923C
-    classDef core fill:#4C1D95,color:#fff,stroke:#A78BFA
-    class A root
-    class B,B1,B2,B3 dev
-    class C,C1,C2,C3 sec
-    class D,D1,D2,D3 core
+%%{init: {'themeVariables': {'pie1': '#FF4FD8', 'pie2': '#3DF5FF', 'pie3': '#7CFF4F', 'pie4': '#FF8A3D', 'pieStrokeColor': '#140A2E', 'pieStrokeWidth': '3px', 'pieOuterStrokeColor': '#FFD93D', 'pieOuterStrokeWidth': '4px', 'pieSectionTextColor': '#140A2E'}}}%%
+pie showData
+    title Where the work went · days with real work per track
+    "🌐 Web & building" : 71
+    "🧠 DSA" : 17
+    "🛡️ Cybersecurity" : 31
+    "📺 Lore (YouTube)" : 3
 ```
 
-### 💻 Software development
+<sub>Auto-generated from `daily-logs/` · last save: <b>2026-12-06</b> · a track counts when its "Topic(s) covered today" is about learning, building or career prep (Sections 1–3), or a YouTube row is filled (Section 4).</sub>
+<!-- QUEST-STATS:END -->
 
-Learning through the **Apna College Sigma Batch**, project work, documentation, and hands-on practice.
+> [!IMPORTANT]
+> **HP is not XP.** HP counts the days I *showed up* and logged. XP only grows fast when a log shows real learning or building. A high HP with slow XP means I'm logging but not working — that gap is the real boss of this game.
 
-- HTML, CSS, JavaScript, responsive UI development
-- React and modern frontend workflows
-- Node.js and backend fundamentals
-- REST APIs, databases, and full-stack applications
-- Git, GitHub, deployment, debugging, and performance
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
 
-### 🛡️ Cybersecurity and ethical hacking
+## 🗺️ OVERWORLD
 
-Learning through the **New Version Hacker (NVH) Ethical Hacking Course**, practical labs, CTF platforms, and independent research.
+<div align="center">
+<img src="assets/arcade/overworld.svg" alt="Pixel world map of 2026 with one zone per month connected by a road; the player walks from June to the latest zone" width="100%"/>
+</div>
 
-- Linux and Kali Linux
-- Reconnaissance and network analysis
-- Web application vulnerabilities and security testing
-- Nmap, Wireshark, Burp Suite, Metasploit, and related tools
-- Wireless security, digital forensics, and vulnerability analysis
-- Responsible disclosure and authorized security testing
+<details>
+<summary><b>📜 Zone guide</b> — what happened in each world, straight from the logs</summary>
 
-### 🧠 Programming and computer science
+<br/>
 
-- Java and data structures / algorithms
-- C++ fundamentals and programming practice
-- Technical reading, tutorials, and research
-- Connecting development concepts with real-world security
+| Zone | Month | Lore |
+|:--|:--:|:--|
+| 🌱 **Foundation Fields** | Jun | The opening sprint: flowcharts → Java Ch 7–19, C++ up to pointers, HTML L1–L2, CSS through Flexbox, NVH networking (OSI model, ports) to Class 48. |
+| ⚔️ **Gauntlet Gorge** | Jul | Interview season: TCS NQT and Ninja, KFintech, SAP Labs. Computer Networks supplementary exam done on 22 Jul. JavaScript sprint begins on 26 Jul. |
+| 🔨 **Builder's Forge** | Aug | JS Parts 1–10 finished, Red Hat Linux Days 1–8. Then the forge took over: GitAtlas, SnapURL, SiteShield, portfolio. The 17 Aug reset log was written here. |
+| 🌩️ **Storm Pass** | Sep | The 84-day chain broke on 4 Sep. A family emergency, then illness. Winter Arc started twice. A 3D metallic portfolio got built anyway. |
+| 🏔️ **Placement Peaks** | Oct | Infosys and Bajaj Finserv rounds, mid-sems, a birthday, Durga Puja. SEO/GEO work on the portfolio and NVH Classes 10–11. |
+| 🏰 **DevVault Dungeon** | Nov | Fever and Diwali, then builder mode: DevVault, DevSpace, GitAtlas, Netscope, and fixing issues on my GitHub repos. |
+| 🏁 **HackQuest Keep** | Dec | Study vacation. TCS HackQuest S11 — six hours straight on 5 Dec. **← you are here** |
 
-<sub>These are learning areas, not claims of professional mastery. The daily logs document the actual work.</sub>
+> [!TIP]
+> **Hidden lore — 17 Aug:** *“I have successfully wasted 2 months by procrastination… but 18 August onwards it’ll be rectified.”* The honest save files are what made this cutscene possible.
 
----
+</details>
 
-## 📊 Progress dashboard
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
 
-| Metric | Latest verified status |
-|---|---:|
-| 📅 Journey started | **12 June 2026** |
-| 🗓️ Latest daily log commit in the previous verified snapshot | **29 October 2026** |
-| 🔥 Consecutive repository log streak in that snapshot | **10 days · 20–29 October 2026** |
-| 🏆 Longest GitHub contribution streak | **84 days · 12 June–3 September 2026** |
+## 💾 SAVE DATA
 
-<sub>The 84-day contribution streak is a separate GitHub-wide metric reported by my portfolio's contribution matrix. It is not the same as the consecutive daily-log streak in this repository. The figures above are the last verified snapshot, not a live counter.</sub>
+<div align="center">
+<img src="assets/arcade/savedata.svg" alt="Every day since 12 June 2026 drawn as a pixel block: brighter blocks mean more tracks worked, gold question blocks mean three or more, red X means no log" width="100%"/>
+</div>
 
-### 🏁 Milestone trail
+<sub>🟪 logged · 🟦 1 track · 🩷 2 tracks · 🟨 **?-block** = 3+ tracks in one day · ❌ continue used. Hover a block on desktop to see its date.</sub>
 
-A reminder that consistency is built one checkpoint at a time.
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
+
+## 🏆 TROPHY ROOM
+
+<div align="center">
+<img src="assets/arcade/trophies.svg" alt="Twelve pixel trophies, unlocked ones gold with the unlock date, locked ones grey with progress bars" width="100%"/>
+</div>
+
+<details>
+<summary><b>🔓 How each trophy unlocks</b></summary>
+
+<br/>
+
+| Trophy | Condition |
+|:--|:--|
+| 🥇 First Log | write log #1 |
+| 🔥 7 / 21 / 30 / 60 / 90-Day Run | an unbroken chain of that many days |
+| 💯 Century · 180 Club · Year One | 100 · 180 · 365 logs in total |
+| 📅 Full Month | every single day of a calendar month logged |
+| 🔁 Comeback | start a new chain after one breaks |
+| 🧪 Multiclass | real work on 3+ tracks in a single day |
+
+Trophies are computed from the logs by the engine — they can't be ticked by hand.
+
+</details>
+
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
+
+## 🌳 SKILL TREE
+
+Gold = unlocked · cyan = respawn point (resume here) · grey = locked, next to unlock.
 
 ```mermaid
 flowchart LR
-    M7["✓ 7 days"] --> M21["✓ 21 days"]
-    M21 --> M30["✓ 30 days"]
-    M30 --> M60["✓ 60 days"]
-    M60 --> M90["○ 90 days"]
-    M90 --> M180["○ 180 days"]
-    M180 --> M365["○ 365 days"]
+    subgraph GO["🐹 GO"]
+        direction LR
+        G1["Vars · Control flow"] --> G2["Slices · Maps · Range"] --> G3["Functions & Structs"]
+    end
+    subgraph SEC["🛡️ SECURITY · NVH"]
+        direction LR
+        S1["Networking · OSI · Ports"] --> S2["Classes 1–55"] --> S3["Red Hat Linux D1–8"] --> S4["Classes 9–11"] --> S5["??? next class"]
+    end
+    subgraph CPP["⚙️ C++"]
+        direction LR
+        C1["Loops & Patterns"] --> C2["Functions"] --> C3["Pointers"] --> C4["Ch 15 · paused"]
+    end
+    subgraph DSA["🧠 DSA · Java"]
+        direction LR
+        J1["Basics Ch 7–10"] --> J2["Patterns"] --> J3["Functions"] --> J4["Arrays"] --> J5["2D Arrays"] --> J6["Strings"] --> J7["Sorting"] --> J8["Bit Manipulation"] --> J9["??? Ch 20"]
+    end
+    subgraph WEB["🌐 WEB DEV · Sigma"]
+        direction LR
+        W1["HTML L1–L2"] --> W2["CSS 1–5"] --> W3["Flexbox"] --> W4["JS Parts 1–10"] --> W5["DOM & Events"] --> W6["👾 Simon Says"]
+        W3 --> W7["CSS 6 · Grid"]
+        W6 --> W8["React"]
+    end
 
-    classDef done fill:#14532D,color:#fff,stroke:#4ADE80
-    classDef next fill:#1E293B,color:#CBD5E1,stroke:#64748B,stroke-dasharray:5 5
-    class M7,M21,M30,M60 done
-    class M90,M180,M365 next
+    classDef got fill:#FFD93D,color:#140A2E,stroke:#140A2E,stroke-width:2px
+    classDef here fill:#3DF5FF,color:#140A2E,stroke:#FF4FD8,stroke-width:3px
+    classDef locked fill:#2A1A5E,color:#8B7FC7,stroke:#4B4570,stroke-dasharray:4 3
+    class W1,W2,W3,W4,W5,W6,J1,J2,J3,J4,J5,J6,J7,C1,C2,S1,S2,S3,G1 got
+    class J8,C3,S4,G2 here
+    class W7,W8,J9,C4,S5,G3 locked
+    style WEB fill:#140A2E,stroke:#FF4FD8,stroke-width:3px,color:#FF4FD8
+    style DSA fill:#140A2E,stroke:#3DF5FF,stroke-width:3px,color:#3DF5FF
+    style CPP fill:#140A2E,stroke:#8B7FC7,stroke-width:3px,color:#8B7FC7
+    style SEC fill:#140A2E,stroke:#7CFF4F,stroke-width:3px,color:#7CFF4F
+    style GO fill:#140A2E,stroke:#FF8A3D,stroke-width:3px,color:#FF8A3D
 ```
 
-- [x] 🟢 **7 days** — One week of showing up.
-- [x] 🟡 **21 days** — Three weeks of consistency.
-- [x] 🟠 **30 days** — One month of documented progress.
-- [x] 🔴 **60 days** — Two months of compounding effort.
-- [ ] 🔥 **90 days** — A full quarter of consistency.
-- [ ] 💀 **180 days** — Half a year of proof.
-- [ ] 👑 **365 days** — One complete year.
+<details>
+<summary><b>📍 Respawn points</b> — exactly where each track resumes</summary>
 
-Milestones are updated only when supported by the repository history.
+<br/>
 
----
+| Track | Last checkpoint in the logs | Respawn at |
+|:--|:--|:--|
+| 🌐 Web Dev | JS Part 10 (3 Aug) · JS mini project (10 Aug) | **CSS Part 6 → Grid**, after a revision pass |
+| 🧠 Java DSA | Ch 19 · Bit Manipulation (13 Aug) | **Ch 20** |
+| ⚙️ C++ | Ch 14 · Pointers (23 Jun) | **Ch 15** — paused until Java DSA is done |
+| 🛡️ NVH | Classes 10 & 11 (28 Oct) | **Class 12** |
+| 🐹 Go | `range` in `root.go` | **functions & structs** |
 
-## 🔄 The daily progress loop
+</details>
 
-The goal is not to study endlessly. It is to learn something, apply it, reflect, and return with a clearer next step.
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
 
-```mermaid
-flowchart TD
-    A(["☀️ Start the day"]) --> B["📚 Learn a concept"]
-    B --> C["⌨️ Practise or build"]
-    C --> D["🧪 Test, debug, experiment"]
-    D --> E["✍️ Write an honest daily log"]
-    E --> F["🎯 Choose the next small goal"]
-    F --> A
+## 👾 BOSS RUSH
 
-    classDef start fill:#14532D,color:#fff,stroke:#4ADE80
-    classDef action fill:#172554,color:#fff,stroke:#60A5FA
-    classDef log fill:#713F12,color:#fff,stroke:#FACC15
-    class A start
-    class B,C,D,F action
-    class E log
-```
+Every test and interview is a boss fight. Win or lose, each one leaves XP in the logs.
 
-### What a useful daily log contains
+| Stage | Boss | Arena | Battle log |
+|:--:|:--|:--|:--|
+| 1-1 | 📝 **TCS NQT** | 18 Jun | written test, then travel |
+| 1-2 | 🎤 **TCS Ninja** | 22 Jun | interview round in Bhubaneswar |
+| 2-1 | 🏦 **KFintech** | 14 Jul | ✅ **Technical Round 1 cleared** — one of 4 to reach Round 2 |
+| 2-2 | 🔷 **SAP Labs** | 15 Jul | interview round |
+| 2-3 | 📡 **Computer Networks supplementary** | 22 Jul | ✅ exam done |
+| 3-1 | 🟦 **Infosys** | 29 Sep · 12 Oct | two test attempts |
+| 3-2 | 💳 **Bajaj Finserv** | 19 Oct | HR interview |
+| 4-1 | 🌍 **GlobalX** | 19 Nov | internship round |
+| 4-2 | 🏁 **TCS HackQuest S11** | 5 Dec | 6-hour hackathon, one sitting |
 
-| Section | What to capture |
-|---|---|
-| 📚 Learning | What I studied or practised |
-| 💡 Understanding | What I can now explain in my own words |
-| 🧪 Practical work | Code, projects, labs, or challenges attempted |
-| 🧩 Blockers | Mistakes, bugs, and questions to revisit |
-| ⏱️ Reflection | Time spent and an honest end-of-day review |
-| 🎯 Next step | One concrete priority for tomorrow |
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
 
-A small, truthful entry is better than a long entry written just to look productive.
+## 🎒 INVENTORY
 
----
-
-## 🔬 A security mindset
-
-Development and security are not separate worlds. Understanding how applications are built helps me understand how they can fail—and how to make them stronger.
-
-```mermaid
-flowchart LR
-    A["🔎 Reconnaissance"] --> B["🧭 Understand the attack surface"]
-    B --> C["🧪 Authorized testing"]
-    C --> D["📋 Analyse findings"]
-    D --> E["🛠️ Recommend fixes"]
-    E --> F["🔁 Retest & improve"]
-    F -. "Continuous learning" .-> A
-```
-
-> *If you can build it, you can break it. If you can break it, you can harden it.*
-
-All security practice belongs in authorized labs, owned systems, or environments where explicit permission has been granted.
-
----
-
-## 🧰 Projects and practical work
-
-I learn best by building, shipping, testing, and improving real things.
-
-| Project | What it represents |
-|---|---|
-| [GitAtlas](https://github.com/arman080325/GitAtlas-Project) | GitHub-focused project and developer tooling |
-| [CineRoulette](https://github.com/arman080325/cineroulette) | Movie discovery and recommendation application |
-| [Full-Stack Travel Platform](https://github.com/arman080325/Full-Stack-Travel-Platform) | Full-stack travel web application |
-| [SiteShield Web](https://github.com/arman080325/SiteShield-Web) | Website and security-focused project |
-| [DevTrackr](https://github.com/arman080325/DevTrackr-Learning-Progress) | Learning progress and developer tracking |
-| [Event Management Project](https://github.com/arman080325/Event-Management-Project) | Event management application |
-| [GrabMedia](https://github.com/arman080325/GrabMedia-Project) | Media utility project |
-| [SnapURL](https://github.com/arman080325/SnapURL-Project) | URL utility project |
-| [Banking Management System](https://github.com/arman080325/Banking-Management-System-Java) | Java application and software fundamentals |
-| [Student Management System](https://github.com/arman080325/Student-Management-System-Java-Springboot) | Java and Spring Boot application |
-
-Explore my [GitHub profile](https://github.com/arman080325) for more work. Project names and scopes may evolve as the work develops.
-
----
-
-## ⚙️ My daily logging workflow
-
-The daily log template is the starting point for each entry. From the repository root:
-
-```bash
-# Create today's entry (only if it does not already exist)
-mkdir -p logs
-touch "logs/$(date +%F).md"
-
-# Review, stage, commit, and push
-git status
-git add .
-git commit -m "log: $(date +%F)"
-git push
-```
-
-Edit the new file before committing. If the repository's folder layout changes, keep the commands aligned with the actual location of the daily entries. Never overwrite an existing day's log accidentally.
-
----
-
-## 🌱 On the days I don't feel like it
-
-There will be days when I'm tired, distracted, behind schedule, or stuck on something that should have been simple.
-
-I'll lower the scope before I abandon the habit. I can revise one concept, read documentation, fix one bug, or write a short reflection.
-
-Rest when it is needed. Return without turning one difficult day into a reason to quit.
+**~189 items** collected while training. Every item links to its folder in [`codes/`](codes).
 
 <div align="center">
-
-### Consistency is not perfection.
-### It is the decision to keep returning.
-
+<img src="https://skillicons.dev/icons?i=java,cpp,js,html,css,go,python,nodejs,linux,kali,git,github,vscode,powershell&perline=14" alt="Java, C++, JavaScript, HTML, CSS, Go, Python, Node.js, Linux, Kali, Git, GitHub, VS Code, PowerShell"/>
 </div>
 
----
+| Slot | Item | Qty | Rarity | Effect |
+|:--:|:--|:--:|:--:|:--|
+| ☕ | [**Java scrolls**](codes/apna%20college/java) | 73 | ⭐⭐⭐⭐ | patterns, prime and binary/decimal functions, leap year, swaps |
+| 🗡️ | [Array blades](codes/apna%20college/java/Arrays) | 9 | ⭐⭐⭐⭐ | binary search · subarray sums ×3 · **trapping rainwater** · **buy & sell stocks** |
+| 🧭 | [Matrix compasses](codes/apna%20college/java/2D%20Arrays) | 6 | ⭐⭐⭐⭐ | **spiral matrix** · diagonal sum (+ optimised) · transpose · **staircase search** |
+| 🧵 | [String threads](codes/apna%20college/java/Strings) | 9 | ⭐⭐⭐ | palindrome · StringBuilder · compression · shortest path |
+| 🔃 | [Sorting stones](codes/apna%20college/java/Sorting%20Algos) | 6 | ⭐⭐⭐ | bubble (+ optimised) · selection · insertion · counting · built-in |
+| 🧿 | [Bit runes](codes/apna%20college/java/Bit%20manipulation) | 11 | ⭐⭐⭐⭐⭐ | get / set / clear / update i-th bit · power of two · count set bits · fast exponentiation |
+| ⚙️ | [**C++ gears**](codes/apna%20college/c++) | 46 | ⭐⭐⭐ | patterns · functions · pass by value vs reference · pointers · arrays |
+| 🟨 | [**JavaScript charms**](codes/apna%20college/Javascript) | 43 | ⭐⭐⭐⭐ | map / filter / reduce / every · destructuring · spread & rest · timers · try/catch |
+| 🖱️ | [DOM gauntlets](codes/apna%20college/Javascript/DOM%20Intro) | — | ⭐⭐⭐ | DOM manipulation · event listeners · to-do app |
+| 🎮 | [**Simon Says cartridge**](codes/apna%20college/Javascript/Simon%20Say%20Game) | 1 | 🌟 **legendary** | first complete browser game — HTML + CSS + JS |
+| 🎨 | [Web dev tiles](codes/apna%20college/web%20dev) | 10 | ⭐⭐ | selectors & inheritance · box model · assignments |
+| 🐹 | [Go pebbles](codes/Go%20Lang) | 10 | ⭐⭐⭐ | variables · constants · if/else · switch · loops · arrays · slices · maps · range |
+| 🐍 | [Python egg](codes/apna%20college/python) | 1 | ⭐ | hatching soon |
 
-## 🎯 The bigger picture
+<details>
+<summary><b>📚 Spellbook</b> — 31 lecture tomes in <code>daily-slides/</code>, by the day they were studied</summary>
 
-I want this repository to become a useful record of how I grow as an engineer: from learning fundamentals to building complete applications, from understanding networks to testing software securely, and from following tutorials to solving problems independently.
+<br/>
 
-If someone discovers this repository during a hiring process, I hope the history gives them a genuine view of how I learn and work. But the primary audience remains the person writing the next entry.
+| Day | Tomes |
+|:--|:--|
+| [15 Jun](daily-slides/2026-06-15) | HTML Level 2 · Conditional Statements (C++ & Java) |
+| [16 Jun](daily-slides/2026-06-16) | CSS Getting Started · CSS Part 2 · Loops (C++ & Java) |
+| [17 Jun](daily-slides/2026-06-17) | CSS Parts 3–4 · Patterns (C++ & Java) · Python Day 1 |
+| [19 Jun](daily-slides/2026-06-19) | CSS Flexbox + cheatsheet · Functions (C++ & Java) |
+| [20 Jun](daily-slides/2026-06-20) | Advanced Patterns · Arrays Part 1 · Binary Number System |
+| [26 Jul](daily-slides/2026-07-26) → [3 Aug](daily-slides/2026-08-03) | JavaScript Parts 1–10 + notes |
+| [13 Aug](daily-slides/2026-08-13) | Ch 19 · Bit Manipulation |
 
-**Make the next day count.**
+</details>
 
----
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
 
-## 🔗 Find me online
+## 🗡️ SIDE QUESTS
 
-- 🌐 **Portfolio:** [arman-portfolio.online](https://www.arman-portfolio.online/)
-- 💻 **GitHub:** [@arman080325](https://github.com/arman080325)
-- 📓 **This repository:** [arman-learning-streak](https://github.com/arman080325/arman-learning-streak)
+Projects that pulled me off the main quest — and paid out XP the lectures couldn't.
+
+| | Quest | Loot | Seen in logs |
+|:--:|:--|:--|:--|
+| 🗺️ | [**GitAtlas**](https://github.com/arman080325/GitAtlas-Project) | GitHub-focused developer tooling | 16 Aug → Dec · 🟢 active |
+| 🔐 | [**DevVault**](https://github.com/arman080325/DevVault) | TypeScript developer vault | Nov → Dec · 🟢 active |
+| 🧪 | [**arman-devspace**](https://github.com/arman080325/arman-devspace) | a workspace to explore and modernise 100+ open-source projects | Nov · 🟢 active |
+| 📡 | [**Netscope**](https://github.com/arman080325/Network-packet-analyzer) | network packet analyzer | Jul · Oct |
+| 🛡️ | [**SiteShield**](https://github.com/arman080325/SiteShield-Web) | website security project | Aug |
+| 🎬 | [**CineRoulette**](https://github.com/arman080325/cineroulette) | movie discovery & recommendations | Jul |
+| 🔗 | [**SnapURL**](https://github.com/arman080325/SnapURL-Project) | production-style URL shortener | Aug |
+| 🛣️ | [**NH44**](https://github.com/arman080325/NH44-project) | TypeScript web project | Aug |
+| 🌐 | [**Portfolio**](https://github.com/arman080325/Arman-Portfolio) | home base · 3D metallic build · SEO/GEO tuning | Sep → Oct |
+| 🏁 | [**TCS HackQuest S11**](https://github.com/arman080325/TCS-HackQuest-S11) | hackathon run | Dec |
+
+<sub>Older quests: [DevTrackr](https://github.com/arman080325/DevTrackr-Learning-Progress) · [Full-Stack Travel Platform](https://github.com/arman080325/Full-Stack-Travel-Platform) · [Event Management](https://github.com/arman080325/Event-Management-Project) · [GrabMedia](https://github.com/arman080325/GrabMedia-Project) · [Banking System (Java)](https://github.com/arman080325/Banking-Management-System-Java) · [Student Management (Spring Boot)](https://github.com/arman080325/Student-Management-System-Java-Springboot)</sub>
+
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
+
+## 🎮 CONTROLS
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> SPAWN: ☀️ newday.ps1
+    SPAWN --> GRIND: learn · build · debug
+    GRIND --> JOURNAL: fill today's log
+    JOURNAL --> RENDER: quest-engine.js
+    RENDER --> SAVE: 🌙 pushlog.ps1
+    SAVE --> SPAWN: next morning
+    GRIND --> LOWSCOPE: bad day?
+    LOWSCOPE --> JOURNAL: one honest line
+```
+
+| Button | Command | What it does |
+|:--:|:--|:--|
+| **`START`** | `.\newday.ps1` | spawns `daily-logs/YYYY-MM-DD.md` from `TEMPLATE.md` + a `daily-slides/YYYY-MM-DD/` folder — never overwrites |
+| **`B`** | `Get-ChildItem -Recurse -Filter *.class -File \| Remove-Item -Force` | clears compiled Java leftovers (swap in `*.exe` for C++) |
+| **`SELECT`** | `node scripts/quest-engine.js` | re-renders every pixel screen + the save-file stats from the logs |
+| **`SAVE`** | `.\pushlog.ps1` | commits as `log: YYYY-MM-DD`, pushes, prints *“Day … locked in. Sleep well.”* |
+
+<details>
+<summary><b>🧬 HUD breakdown</b> — every panel of the daily log (<code>TEMPLATE.md</code>)</summary>
+
+<br/>
+
+| HUD panel | What it tracks |
+|:--|:--|
+| 🔥 Promise + mood | a fixed pledge · *Locked In / Grinding / Low energy but showing up* |
+| 🌐 Section 1 · Web Dev | topics · what I *understood* · code · doubts · progress % |
+| 🧠 Section 2 · DSA | same, for Java / C++ |
+| 🛡️ Section 3 · NVH | topics · tool or technique · CTF / lab outcome |
+| 📺 Section 4 · YouTube lore | up to 3 videos + one takeaway each |
+| 🧠 Cross-skill combos | where one track powered another |
+| 🏗️ Projects | what got pushed or deployed |
+| ⏱️ Time log | deep-work blocks · total focused hours |
+| 📊 End-of-day review | focus · learning · consistency · energy, scored /5 |
+| 🚀 Next-day plan | top 3 non-negotiables + one upgrade |
+| 💬 Message to future me | one line for the player reading this in a year |
+
+</details>
+
+<details>
+<summary><b>🗂️ Level select</b> — repository map</summary>
+
+<br/>
+
+```text
+arman-learning-streak/
+├── 💾 daily-logs/         one save file per day → 2026-06-12.md … today
+├── 📚 daily-slides/       spellbook: lecture PDFs by study date
+├── 🎒 codes/
+│   ├── apna college/      java/ · c++/ · Javascript/ · web dev/ · python/
+│   └── Go Lang/           Go fundamentals
+├── 👾 assets/arcade/      title · player · overworld · savedata · trophies · credits · divider
+├── 🕹️ scripts/
+│   └── quest-engine.js    the engine: daily-logs → pixel screens + stats (zero dependencies)
+├── 🧾 TEMPLATE.md         the save-file format
+├── ☀️ newday.ps1          START
+└── 🌙 pushlog.ps1         SAVE
+```
+
+</details>
+
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
+
+## 📜 QUEST LOG
+
+**⭐ Main quests**
+
+- [ ] 🔥 Build the 1UP chain to **30**, then beat the **84-day hi-score**
+- [ ] 🏆 Unlock **180 Club**, then **Year One**
+- [ ] ⚔️ Push *days with real work* above **60%** of all logs
+- [ ] 🌐 Respawn web dev at **CSS Part 6 → Grid** (revision pass first)
+- [ ] 🧠 Clear **Java DSA Ch 20+**, then unpause C++ at Ch 15
+- [ ] 🛡️ NVH **Class 12+**, with one lab or CTF outcome logged every week
+
+**🗡️ Side quests**
+
+- [ ] 🐹 Go: functions & structs
+- [ ] 🇩🇪 Start the German sessions planned since August
+- [ ] ⏱️ Actually fill the **time log** — total focused hours are still blank in most saves
+- [ ] 📺 Log at least one YouTube lesson a week to level up **LORE**
+
+<img src="assets/arcade/divider.svg" width="100%" alt=""/>
+
+## 💀 CONTINUE?
+
+```diff
+  GAME OVER?
+- ▶ NO   — skip today's log because the day "doesn't count"
++ ▶ YES  — shrink the level instead of quitting:
++          revise one concept · read one page of docs · fix one bug · write one honest line
+```
+
+Six continues used so far, zero quits. Rest when it's needed, write the save anyway, and keep going.
 
 <div align="center">
 
-*Started on 12 June 2026 · Progress documented one day at a time.*
+<img src="assets/arcade/credits.svg" alt="End credits rolling: starring Arman, written by the daily logs, thank you for playing, to be continued" width="100%"/>
+
+**[🌐 HOME BASE](https://www.arman-portfolio.online/) · [👾 PLAYER PROFILE](https://github.com/arman080325) · [💾 THIS CARTRIDGE](https://github.com/arman080325/arman-learning-streak)**
+
+<sub>Original pixel art, font and sprites — drawn by <code>scripts/quest-engine.js</code>.</sub>
 
 </div>
 
 <!--
-Maintenance notes:
-- Refresh the progress snapshot only after checking distinct daily log dates.
-- Keep the repository log streak separate from the GitHub-wide contribution streak.
-- Tick milestones only when verified by repository history.
-- Keep project links aligned with public repositories.
-- Do not publish private project details or credentials here.
+Maintenance notes
+- Run `node scripts/quest-engine.js` before pushing: it redraws assets/arcade/*.svg and the QUEST-STATS block.
+- Hand-edited: the skill tree classes, respawn points, boss rush, side quests and quest log. Update them when a log moves something forward.
+- Trophies, level, XP and every counter are computed from daily-logs — never edit them by hand.
+- Zone names for new months live in the ZONES map inside quest-engine.js.
+- Never publish private project details or credentials here.
 -->
